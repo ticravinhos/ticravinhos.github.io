@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Códigos de Medicamentos
 // @namespace    http://tampermonkey.net
-// @version      1.0
+// @version      1.0.1
 // @description  Mostra lista suspensa com nomes de remédios e preenche o código
 // @match        *://*/*
 // @grant        none
@@ -73,7 +73,8 @@
 { nome: 'HIDROCLOROTIAZIDA (25 MG)-(Comprimido) ', codigo: '951034-1' },
 { nome: 'HIDROXIDO DE ALUMINIO (61,5 mg/ml)-(Susp oral) ', codigo: '451674-0' },
 { nome: 'HIPOCLORITO DE SODIO (0,025)-(Solucao) ', codigo: '951006-6' },
-{ nome: 'IVERMECTINA (6mg)-(Comprimido) ', codigo: '024010-9' },
+{ nome: 'IVERMECTINA (6mg)-(Comprimido)', codigo: '024010-9' },
+{ nome: 'ITRACONAZOL * (100 MG)-(Capsula)', codigo: '951088-0' },
 { nome: 'LEVODOPA + BENSERAZIDA (200 MG + 50 MG)', codigo: '011678-0' },
 { nome: 'LEVODOPA + CARBIDOPA (250MG + 25 MG)', codigo: '451377-6' },
 { nome: 'LEVOTIROXINA (100 MCG)-(Comprimido) ', codigo: '007560-0' },
