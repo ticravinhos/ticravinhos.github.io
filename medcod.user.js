@@ -20,10 +20,13 @@
 { nome: 'ALBENDAZOL (40 mg/mL)-(Susp oral) ', codigo: '241007-2' },
 { nome: 'ALBENDAZOL (400 mg)-(Comp mastig) ', codigo: '241007-1' },
 { nome: 'ALENDRONATO DE SÓDIO (70 MG)-(Comprimido)', codigo: '011681-0' },
+{ nome: 'ALGESTONA ACETOFENIDA + ESTRADIOL, ENANTATO (150 mg/mL + 10 mg/mL)-(Sol injet)', codigo: '240845-1' },
 { nome: 'ALOPURINOL (300 MG)-(Comprimido) ', codigo: '007589-8' },
 { nome: 'AMIODARONA (200 MG)-(Comprimido) ', codigo: '451630-9' },
 { nome: 'AMOXICILINA (250 MG / 5 ML)-(Susp oral) ', codigo: '451196-0' },
 { nome: 'AMOXICILINA (500 MG)-(Comprimido) ', codigo: '451186-2' },
+{ nome: 'AMOXICILINA + CLAVULANATO DE POTÁSSIO ** (500 + 125 MG)-(COM)', codigo: '240102-2' },
+{ nome: 'AMOXICILINA + CLAVULANATO DE POTÁSSIO ** (50 MG/ML + 12,5 MG/ML)-(Susp oral)', codigo: '009668-2' },
 { nome: 'ANLODIPINO (5 MG)-(Comprimido) ', codigo: '010420-0' },
 { nome: 'ATENOLOL (50 mg)-(COM) ', codigo: '240277-1' },
 { nome: 'AZITROMICINA (500 MG)-(Comprimido)', codigo: '951123-2' },
@@ -73,8 +76,8 @@
 { nome: 'HIDROCLOROTIAZIDA (25 MG)-(Comprimido) ', codigo: '951034-1' },
 { nome: 'HIDROXIDO DE ALUMINIO (61,5 mg/ml)-(Susp oral) ', codigo: '451674-0' },
 { nome: 'HIPOCLORITO DE SODIO (0,025)-(Solucao) ', codigo: '951006-6' },
-{ nome: 'IVERMECTINA (6mg)-(Comprimido)', codigo: '024010-9' },
 { nome: 'ITRACONAZOL * (100 MG)-(Capsula)', codigo: '951088-0' },
+{ nome: 'IVERMECTINA (6mg)-(Comprimido) ', codigo: '024010-9' },
 { nome: 'LEVODOPA + BENSERAZIDA (200 MG + 50 MG)', codigo: '011678-0' },
 { nome: 'LEVODOPA + CARBIDOPA (250MG + 25 MG)', codigo: '451377-6' },
 { nome: 'LEVOTIROXINA (100 MCG)-(Comprimido) ', codigo: '007560-0' },
@@ -104,6 +107,9 @@
 { nome: 'NORETISTERONA (0,35 MG)-(Comprimido) ', codigo: '451836-0' },
 { nome: 'OLEO MINERAL (PURO)-(Sol oral) ', codigo: '451093-9' },
 { nome: 'OMEPRAZOL (20 MG)-(Capsula) ', codigo: '006507-8' },
+{ nome: 'ONDANSETRONA (4 mg)-(Comp dispers)', codigo: '240363-3' },
+{ nome: 'ONDANSETRONA (8 mg)-(Comp dispers)', codigo: '240363-1' },
+{ nome: 'ONDANSETRONA (2 mg/mL)-(Sol injet)', codigo: '240363-2' },
 { nome: 'OSELTAMIVIR (75 MG)-(Comprimido) ', codigo: '999999-1' },
 { nome: 'PARACETAMOL (200 MG/ML)-(Sol oral concent) ', codigo: '458068-0' },
 { nome: 'PARACETAMOL (500 MG)-(Comprimido) ', codigo: '451662-7' },
@@ -154,6 +160,7 @@
 { nome: 'ESTRADIOL + NORETISTERONA (5 MG + 50 MG)', codigo: '951099-6' },
 { nome: 'HEPARINA SÓDICA (5000 UI - 0,25ML - SUBCUTANEA)', codigo: '009459-0' },
 { nome: 'MEDROXIPROGESTERONA (150 MG/ML)-(Sol injet) ', codigo: '951017-1' },
+{ nome: 'MEDROXIPROGESTERONA, ACETATO + ESTRADIOL, CIPIONATO (50 mg/mL + 10 mg/mL - AP 0,5 mL)-(SUSP INJ)', codigo: '240843-1' },
 { nome: 'ACIDO VALPROICO (250 MG)-(Comprimido) ', codigo: '951010-4' },
 { nome: 'ACIDO VALPROICO (250MG / 5ML)-(Sol oral) ', codigo: '451629-5' },
 { nome: 'ACIDO VALPROICO (500 MG)-(Comprimido) ', codigo: '451509-4' },
@@ -229,7 +236,7 @@
 { nome: 'BICARBONATO DE SODIO (8,4% - 10 ML)-(Sol injet) ', codigo: '451363-6' },
 { nome: 'BICARBONATO DE SODIO (8,4% - 250 ML)-(Sol injet) ', codigo: '451136-6' },
 { nome: 'BROMOPRIDA (10 MG)-(Sol injet) ', codigo: '010605-0' },
-{ nome: 'CEFTRIAXONA (500 mg)-(Po liof) ', codigo: '240115-5' },
+{ nome: 'CEFTRIAXONA ** (1 GRAMA - INTRAMUSCULAR)-(Po liof injet)', codigo: '240115-4' },
 { nome: 'CEFUROXIMA (250 mg)-(Comprimido)', codigo: '240129-2' },
 { nome: 'CETOPROFENO (100 MG - ENDOVENOSO)-(Sol injet) ', codigo: '007635-5' },
 { nome: 'CLORETO DE POTASSIO (19,1%)-(Sol injet) ', codigo: '451871-9' },
@@ -254,8 +261,8 @@
 { nome: 'HIDROCORTISONA (100 MG)-(Po liof injet + Sol dilu) ', codigo: '451089-0' },
 { nome: 'HIDROCORTISONA (500 MG)-(Po liof injet + Sol dilu) ', codigo: '451088-2' },
 { nome: 'HIDROXIDO DE POTÁSSIO (10%)-(Solucao) ', codigo: '007501-1' },
-{ nome: 'HIOSCINA  + DIPIRONA  (20 MG + 2500 MG)-(Sol injet) ', codigo: '451059-9' },
-{ nome: 'HIOSCINA  (20 MG/ML)-(Sol injet) ', codigo: '451672-4' },
+{ nome: 'ESCOPOLAMINA + DIPIRONA (20 MG + 2500 MG)-(Sol injet) ', codigo: '451059-9' },
+{ nome: 'ESCOPOLAMINA (20 MG/ML)-(Sol injet)', codigo: '451672-4' },
 { nome: 'LIDOCAINA (2%)-(Sol injet) ', codigo: '451022-0' },
 { nome: 'MEGLUMINA (ANTIMONIATO) (300 MG/ML)-(Sol injet) ', codigo: '458111-0' },
 { nome: 'METILERGOMETRINA (0,2 MG/ML)-(Sol injet) ', codigo: '451032-7' },
@@ -355,7 +362,11 @@
     criarDropdown();
 
     document.addEventListener('input', (e) => {
-        if (e.target.tagName === 'INPUT' && (e.target.type === 'text' || e.target.type === 'search' || !e.target.type)) {
+        if (e.target.tagName === 'INPUT' && e.target.getAttribute('fieldname') === 'medicamento') {
+        /*
+        // verificação genérica, esta versão atribui o script para todos os campos de texto da página 
+        //if (e.target.tagName === 'INPUT' && (e.target.type === 'text' || e.target.type === 'search' || !e.target.type)) {
+        */
             campoAtual = e.target;
             mostrarSugestoes(e.target);
         }
