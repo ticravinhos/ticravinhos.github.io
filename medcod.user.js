@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Códigos de Medicamentos
 // @namespace    http://tampermonkey.net
-// @version      1.0.1
+// @version      1.0.2
 // @description  Mostra lista suspensa com nomes de remédios e preenche o código
 // @match        *://*/*
 // @grant        none
