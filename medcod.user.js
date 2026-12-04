@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Códigos de Medicamentos
 // @namespace    http://tampermonkey.net
-// @version      1.0.3
+// @version      1.0.4
 // @description  Mostra lista suspensa com nomes de remédios e preenche o código
 // @match        *://*/*
 // @grant        none
@@ -77,6 +77,7 @@
 {nome: 'HIDROCLOROTIAZIDA (25 MG)-(Comprimido) ', codigo: '951034-1'},
 {nome: 'HIDROXIDO DE ALUMINIO (61,5 mg/ml)-(Susp oral) ', codigo: '451674-0'},
 {nome: 'HIPOCLORITO DE SODIO (0,025)-(Solucao) ', codigo: '951006-6'},
+{nome: 'DEXTRANA + HIPROMELOSE (COLIRIO LUBRIFICANTE)', codigo: '458103-0'},
 {nome: 'ITRACONAZOL * (100 MG)-(Capsula)', codigo: '951088-0'},
 {nome: 'IVERMECTINA (6mg)-(Comprimido) ', codigo: '024010-9'},
 {nome: 'LEVODOPA + BENSERAZIDA (200 MG + 50 MG)', codigo: '011678-0'},
@@ -117,6 +118,8 @@
 {nome: 'PERMANGANATO DE POTASSIO (100 MG)', codigo: '451082-3'},
 {nome: 'PERMETRINA (1% - 10 mg/mL)-(Locao) ', codigo: '241010-1'},
 {nome: 'PERMETRINA (5% - 50 mg/mL)-(Locao) ', codigo: '241010-2'},
+{nome: 'PQT-U HANSENIASE (ADULTO)', codigo: '242405-1'},
+{nome: 'PQT-U HANSENIASE (INFANTIL)', codigo: '242405-2'},
 {nome: 'PREDNISOLONA (3MG / ML)-(Sol oral) ', codigo: '007590-1'},
 {nome: 'PREDNISONA (20 MG)-(Comprimido) ', codigo: '451675-9'},
 {nome: 'PREDNISONA (5 MG)-(Comprimido) ', codigo: '451222-2'},
