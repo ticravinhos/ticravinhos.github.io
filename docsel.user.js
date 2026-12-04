@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name         Autocompletar Profissionais de Saúde
 // @namespace    http://tampermonkey.net
-// @version      1.0.0
+// @version      1.0.1
 // @description  Mostra lista suspensa ao digitar em txNumCR e preenche Conselho, Número e UF
+// @author       Eduardo Henck Marturano
 // @match        *://*/*
 // @grant        none
 // ==/UserScript==
