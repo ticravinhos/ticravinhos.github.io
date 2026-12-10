@@ -5,24 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inventário de Medicamentos</title>
     <style>
+		@media print {
+			.no-print {
+				display: none !important;
+			}
+		}
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f4f6f9;
             color: #333;
             margin: 0;
-            padding: 20px;
         }
         .container {
-            max-width: 900px;
+            max-width: 1200px;
             margin: 0 auto;
             background: #fff;
-            padding: 25px;
             border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
         h1 {
-            margin-top: 0;
-            color: #1a73e8;
             font-size: 24px;
         }
         .controles {
@@ -52,13 +53,13 @@
         }
         table {
             width: 100%;
-            border-collapse: collapse;
             margin-top: 10px;
         }
         th, td {
-            padding: 12px 15px;
+            padding: 5px;
             text-align: left;
-            border-bottom: 1px solid #e0e0e0;
+            border: 1px solid #555;
+			border-radius: 5px;
         }
         th {
             background-color: #1a73e8;
@@ -68,13 +69,6 @@
         }
         tr:hover {
             background-color: #f1f7ff;
-        }
-        .codigo {
-            font-family: monospace;
-            font-size: 14px;
-            font-weight: bold;
-            color: #0d47a1;
-            white-space: nowrap;
         }
         .status {
             text-align: center;
@@ -88,7 +82,7 @@
 <div class="container">
     <h1>Inventário de Medicamentos e Insumos</h1>
     
-    <div class="controles">
+    <div class="controles no-print">
         <input type="text" id="busca" placeholder="Pesquisar por nome do medicamento ou código..." disabled>
         <span id="contador">Carregando...</span>
     </div>
@@ -96,8 +90,11 @@
     <table>
         <thead>
             <tr>
-                <th>Medicamento / Descrição</th>
-                <th style="width: 130px;">Código</th>
+                <!--<th style="width: 130px;">Código</th>-->
+				<th>MEDICAMENTO</th>
+                <th style="width: 70px;">ESTOQUE</th>
+				<th style="width: 70px;">HYGIA</th>
+				<th style="width: 70px;">DIFERENÇA</th>
             </tr>
         </thead>
         <tbody id="corpo-tabela">
@@ -161,8 +158,11 @@
         // Constrói todas as linhas de uma vez para máxima velocidade
         tbody.innerHTML = dados.map(([nome, codigo]) => `
             <tr>
+                <!--<td class="codigo">${codigo}</td>-->
                 <td>${nome}</td>
-                <td class="codigo">${codigo}</td>
+				<td></td>
+				<td></td>
+				<td></td>
             </tr>
         `).join('');
     }
