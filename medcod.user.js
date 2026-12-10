@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Códigos de Medicamentos
 // @namespace    http://tampermonkey.net
-// @version      1.0.6
+// @version      1.0.7
 // @description  Mostra lista suspensa com nomes de remédios e preenche o código
 // @author       Eduardo Henck Marturano
 // @match        *://*/*
@@ -208,6 +208,7 @@
 ['CARVAO ATIVADO PO (10 G)-(Po oral)', '007303-3'],
 ['CLOREXIDINA DIGLUCONATO (0,2 % - 1.000 mL)-(Solucao aquosa)', '240924-2'],
 ['CLOREXIDINA DIGLUCONATO (0,2 % FR 120 mL)-(Solucao aquosa)', '240924-6'],
+['DIETILTOLUAMIDA (DEET) - REPELENTE (10% -15%)-(Spray)', '241008-1'],
 ['FIXADOR DE LAMINAS ()-(Solucao)', '458022-0'],
 ['LUGOL FORTE ()-(Solucao)', '458026-0'],
 ['PROTETOR SOLAR (FPS 30 - 120 G)-(Locao)', '451057-0'],
