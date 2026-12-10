@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Códigos de Medicamentos
 // @namespace    http://tampermonkey.net
-// @version      1.0.5
+// @version      1.0.6
 // @description  Mostra lista suspensa com nomes de remédios e preenche o código
 // @author       Eduardo Henck Marturano
 // @match        *://*/*
