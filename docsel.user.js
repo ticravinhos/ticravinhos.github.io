@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Profissionais de Saúde
 // @namespace    http://tampermonkey.net
-// @version      1.0.1
+// @version      1.0.2
 // @description  Mostra lista suspensa ao digitar em txNumCR e preenche Conselho, Número e UF
 // @author       Eduardo Henck Marturano
 // @match        *://*/*
@@ -41,6 +41,17 @@
         ["FRANCELINE DANIELLE CANTARIM", "COREN", 93998, "SP"],
         ["LUCIANA BATISTA", "COREN", 181069, "SP"],
         ["PAULA VITOR BUOSI", "COREN", 469170, "SP"],
+        ["CAROLINE MARIA DE LIMA VERZA", "CRM", 288265, "SP"],
+        ["VERENA BORGHINI PAZUELLO", "CRM", 143199, "SP"],
+        ["HUGO FERREIRA SELEGATTO", "CRM", 228821, "SP"],
+        ["DEBORA AIESHA LEITE CANTELLI", "CRM", 190316, "SP"],
+        ["ELENITA ZANON DA SILVA", "COREN", 90124, "SP"],
+        ["FERNANDA JULIANO DE LIMA", "COREN", 496982, "SP"],
+        ["NATHALIA FAHL CICOTTI FISCHER", "CRM", 242298, "SP"],
+        ["PAMELA MARINO DANTONIO ", "CRM", 146064, "SP"],
+        ["MIRELA MIRANDA GOMES RODRIGUES", "CRO", 58169, "SP"],
+        ["RENATA COSTA DE MORAIS ", "CRO", 106769 , "SP"],
+        ["MARILANE RESENDE MESSIAS", "CRM", 69111, "SP"]
     ];
 
     let dropdown = null;
