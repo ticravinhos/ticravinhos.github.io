@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Autocompletar Códigos de Medicamentos
 // @namespace    http://tampermonkey.net
-// @version      1.0.7
+// @version      1.0.8
 // @description  Mostra lista suspensa com nomes de remédios e preenche o código
 // @author       Eduardo Henck Marturano
 // @match        *://*/*
@@ -210,6 +210,7 @@
 ['CLOREXIDINA DIGLUCONATO (0,2 % FR 120 mL)-(Solucao aquosa)', '240924-6'],
 ['DIETILTOLUAMIDA (DEET) - REPELENTE (10% -15%)-(Spray)', '241008-1'],
 ['FIXADOR DE LAMINAS ()-(Solucao)', '458022-0'],
+['FORMOL SOLUCAO (10%)', '458023-0'],
 ['LUGOL FORTE ()-(Solucao)', '458026-0'],
 ['PROTETOR SOLAR (FPS 30 - 120 G)-(Locao)', '451057-0'],
 ['PVPI TOPICO ()-(Solucao)', '451548-5'],
@@ -222,6 +223,7 @@
 ['PAPAINA (2 % - 100 g)-(Gel)', '680234-2'],
 ['PAPAINA (6 % - 100 g)-(Gel)', '680234-6'],
 ['PASTA DE UNNA (500G PT)-(Pasta)', '007303-8'],
+['SULFADIAZINA DE PRATA (1% - 50G)-(Creme)', '007304-5'],
 ['SULFADIAZINA DE PRATA (1% - 400G)-(Creme)', '007305-4'],
 ['VASELINA (PURA)-(Liquido)', '451205-2'],
 ['VASELINA (PURA)-(Pomada)', '451109-9'],
